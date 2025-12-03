@@ -1,0 +1,31 @@
+product_id,product_name,category,brand,unit_price_eur,currency,is_active,created_at
+1,HexaGadget Écran PC,Souris gamer,TechnoWave,1179.64,EUR,0,2024-05-01
+2,TechnoWave Chargeur USB-C,Montre connectée,HexaGadget,180.35,EUR,1,2024-07-23
+3,UrbanGear Ordinateur portable,Chargeur USB-C,ParisSound,303.58,EUR,1,2024-08-25
+4,TechnoWave Montre connectée,Chargeur USB-C,LumièreTech,848.6,EUR,0,2023-01-03
+5,UrbanGear Caméra de sport,Casque audio,LumièreTech,370.33,EUR,0,2023-08-24
+6,HexaGadget Caméra de sport,Ordinateur portable,TechnoWave,205.68,EUR,0,2022-11-23
+7,ParisSound Clavier mécanique,Écran PC,HexaGadget,1071.09,EUR,0,2023-10-28
+8,LumièreTech Chargeur USB-C,Souris gamer,TechnoWave,183.41,EUR,1,2023-06-14
+9,HexaGadget Clavier mécanique,Montre connectée,HexaGadget,565.62,EUR,1,2022-09-11
+10,TechnoWave Enceinte Bluetooth,Casque audio,LumièreTech,1104.82,EUR,1,2024-04-01
+11,HexaGadget Enceinte Bluetooth,Souris gamer,ParisSound,807.74,EUR,1,2023-10-05
+12,UrbanGear Écran PC,Clavier mécanique,UrbanGear,1001.55,EUR,1,2023-02-06
+13,TechnoWave Ordinateur portable,Casque audio,TechnoWave,1064.65,EUR,0,2024-06-10
+14,UrbanGear Ordinateur portable,Casque audio,UrbanGear,717.62,EUR,1,2022-12-25
+15,ParisSound Ordinateur portable,Enceinte Bluetooth,HexaGadget,634.07,EUR,0,2023-09-18
+16,HexaGadget Ordinateur portable,Enceinte Bluetooth,UrbanGear,1186.91,EUR,0,2023-11-15
+17,LumièreTech Chargeur USB-C,Écran PC,TechnoWave,473.47,EUR,1,2024-06-06
+18,TechnoWave Écran PC,Caméra de sport,TechnoWave,58.16,EUR,1,2024-01-06
+19,LumièreTech Clavier mécanique,Caméra de sport,LumièreTech,860.13,EUR,0,2022-07-14
+20,UrbanGear Écran PC,Écran PC,HexaGadget,859.1,EUR,1,2024-01-18
+21,UrbanGear Montre connectée,Clavier mécanique,UrbanGear,724.62,EUR,1,2024-05-18
+22,LumièreTech Souris gamer,Casque audio,UrbanGear,1004.23,EUR,0,2022-08-24
+23,UrbanGear Enceinte Bluetooth,Souris gamer,TechnoWave,818.13,EUR,1,2022-10-20
+24,TechnoWave Clavier mécanique,Console de jeu,HexaGadget,1138.66,EUR,1,2024-10-04
+25,UrbanGear Ordinateur portable,Montre connectée,UrbanGear,623.76,EUR,1,2024-01-11
+26,UrbanGear Chargeur USB-C,Chargeur USB-C,ParisSound,1173.02,EUR,1,2023-09-27
+27,UrbanGear Ordinateur portable,Ordinateur portable,ParisSound,1084.54,EUR,1,2022-06-16
+28,UrbanGear Écran PC,Casque audio,ParisSound,509.88,EUR,1,2023-11-26
+29,UrbanGear Enceinte Bluetooth,Enceinte Bluetooth,HexaGadget,426.4,EUR,1,2022-12-30
+30,LumièreTech Chargeur USB-C,Ordinateur portable,ParisSound,1014.93,EUR,1,2023-07-14
