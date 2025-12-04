@@ -1,0 +1,37 @@
+{
+  "datasets": [
+    {
+      "name": "clients",
+      "input_path": "data/row/clients.csv",
+      "format": "csv",
+      "options": {
+        "sep": ",",
+        "encoding": "utf-8",
+        "header": true
+      }
+    },
+    {
+      "name": "commandes",
+      "input_path": "data/row/commandes.xlsx",
+      "format": "xlsx",
+      "options": {
+        "sheet_name": "Commandes"
+      }
+    },
+    {
+      "name": "log_api",
+      "input_path": "data/row/log_api.json",
+      "format": "json",
+      "options": {
+        "orient": "records",
+        "lines": false
+      }
+    },
+    {
+      "name": "transactions",
+      "input_path": "data/row/transactions.parquet",
+      "format": "parquet",
+      "options": {}
+    }
+  ]
+}
